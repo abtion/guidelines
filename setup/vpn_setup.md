@@ -32,7 +32,7 @@ Tested on Ubuntu 24.04.
 ### Install WireGuard
 
 ```sh
-sudo apt install wireguard-tools
+sudo apt install wireguard
 ```
 
 ### Add the config
