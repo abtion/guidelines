@@ -53,7 +53,7 @@ The file name decides the tunnel name, so `abtion.conf` gives you a tunnel calle
 
 ### Note your own address
 
-Before you start the VPN, note the address you have without it:
+Before you start the VPN, note the address you have without it. If the tunnel is already running, stop it first (`sudo wg-quick down abtion`, or `sudo systemctl stop wg-quick@abtion` if it starts at boot).
 
 ```sh
 curl -s https://api.ipify.org
@@ -131,4 +131,4 @@ Check that the tunnel is up first:
 sudo wg show
 ```
 
-If nothing is listed, start the VPN with `sudo wg-quick up abtion`, or with `sudo systemctl start wg-quick@abtion` if you set it up to [start at boot](#start-the-vpn-at-boot-optional). If the tunnel is listed, try the connection again and run `sudo wg show` once more. If there is still no recent handshake, stop and start the tunnel the same way: `sudo wg-quick down abtion` and `sudo wg-quick up abtion`, or `sudo systemctl restart wg-quick@abtion` if it starts at boot.
+If nothing is listed, start the VPN with `sudo wg-quick up abtion`, or with `sudo systemctl restart wg-quick@abtion` if you set it up to [start at boot](#start-the-vpn-at-boot-optional). If the tunnel is listed, try the connection again and run `sudo wg show` once more. If there is still no recent handshake, stop and start the tunnel the same way: `sudo wg-quick down abtion` and `sudo wg-quick up abtion`, or `sudo systemctl restart wg-quick@abtion` if it starts at boot.
