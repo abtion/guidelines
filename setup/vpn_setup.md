@@ -8,7 +8,9 @@ You need it when a customer's system only accepts connections from our office ad
 
 Ask in the Slack channel #access-and-permissions for VPN credentials for the CPH office.
 
-You will get a WireGuard config file. It looks like this, with real values instead of the placeholders:
+You will get your WireGuard config file as a link from [secret.abtion.com](https://secret.abtion.com). The link can only be opened once, and it expires after 24 hours if nobody opens it. Open it soon, and save the content in your private 1Password vault straight away. If the link has expired or was already opened, ask for a new one in #access-and-permissions.
+
+The config file looks like this, with real values instead of the placeholders:
 
 ```ini
 [Interface]
