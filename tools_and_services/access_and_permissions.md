@@ -66,6 +66,15 @@ You can request access through Slack in #access-and-permissions.
 
 You can request access to teams through Slack in #access-and-permissions.
 
+## VPN
+
+- Abtion has a WireGuard VPN that makes your traffic look like it comes from the Copenhagen office.
+- Use it when a customer's system only accepts connections from our office addresses, e.g. a database with an IP allowlist.
+- Your VPN config file is a secret. Keep it in your private 1Password vault.
+- Follow [VPN setup](https://inside.abtion.com/setup/vpn_setup.html) to install and use it.
+
+You can request VPN credentials for the CPH office through Slack in #access-and-permissions.
+
 ## Managing accounts:
 
   - Keep the [license overview](https://app.asana.com/0/1149529931138025/list) up to date. This will help us track the activity on services and licenses as well as  make it easier to downgrade/upgrade when needed. 
