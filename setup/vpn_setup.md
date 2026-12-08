@@ -51,6 +51,14 @@ sudo chmod 600 /etc/wireguard/abtion.conf
 
 The file name decides the tunnel name, so `abtion.conf` gives you a tunnel called `abtion`.
 
+### Note your own address
+
+Before you start the VPN, note the address you have without it:
+
+```sh
+curl -s https://api.ipify.org
+```
+
 ### Start the VPN
 
 ```sh
@@ -59,13 +67,13 @@ sudo wg-quick up abtion
 
 ### Check that it works
 
-Before you start the VPN, note your own address:
+Run the same command again with the VPN up:
 
 ```sh
 curl -s https://api.ipify.org
 ```
 
-Run the same command with the VPN up. If all your traffic goes through the VPN, it now shows a different address: the office address. See [AllowedIPs](#allowedips) if it still shows your own address.
+If all your traffic goes through the VPN, it now shows a different address: the office address. See [AllowedIPs](#allowedips) if it still shows your own address.
 
 Then connect to the customer system you need, and run:
 
@@ -123,4 +131,4 @@ Check that the tunnel is up first:
 sudo wg show
 ```
 
-If nothing is listed, start the VPN with `sudo wg-quick up abtion`. If the tunnel is listed, try the connection again and run `sudo wg show` once more. If there is still no recent handshake, stop and start the tunnel.
+If nothing is listed, start the VPN with `sudo wg-quick up abtion`, or with `sudo systemctl start wg-quick@abtion` if you set it up to [start at boot](#start-the-vpn-at-boot-optional). If the tunnel is listed, try the connection again and run `sudo wg show` once more. If there is still no recent handshake, stop and start the tunnel the same way: `sudo wg-quick down abtion` and `sudo wg-quick up abtion`, or `sudo systemctl restart wg-quick@abtion` if it starts at boot.
