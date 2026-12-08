@@ -8,7 +8,7 @@ You need it when a customer's system only accepts connections from our office ad
 
 Ask in the Slack channel #access-and-permissions for VPN credentials for the CPH office.
 
-You will get your WireGuard config file as a link from [secret.abtion.com](https://secret.abtion.com). The link can only be opened once, and it expires after 24 hours if nobody opens it. Open it soon, and save the content in your private 1Password vault straight away. If the link has expired or was already opened, ask for a new one in #access-and-permissions.
+You will get the content of your WireGuard config file as a link from [secret.abtion.com](https://secret.abtion.com). The link can only be opened once, and it expires after 24 hours if nobody opens it. Open it soon, and save the content in your private 1Password vault straight away. If the link has expired or was already opened, ask for a new one in #access-and-permissions.
 
 The config file looks like this, with real values instead of the placeholders:
 
@@ -23,7 +23,7 @@ Endpoint = <endpoint>
 AllowedIPs = <addresses to send through the VPN>
 ```
 
-The config file is a secret: it contains your private key. Save it in your private 1Password vault, and never put it in a repo, a chat message or a ticket. See [Sharing sensitive information](https://inside.abtion.com/tools_and_services/sharing_sensitive_information.html).
+The config file is a secret: it contains your private key. Never put it in a repo, a chat message or a ticket. See [Sharing sensitive information](https://inside.abtion.com/tools_and_services/sharing_sensitive_information.html).
 
 When you no longer need the VPN, ask in #access-and-permissions to have your access removed, as described in [Access and permissions](https://inside.abtion.com/tools_and_services/access_and_permissions.html).
 
