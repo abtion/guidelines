@@ -7,6 +7,6 @@ If someone from Abtion needs access to information stored in the vault, the pers
 
 # Abtion's best-kept secret
 
-When we need to share sensitive information with someone who is not part of 1password, we use [secret.abtion.com](secret.abtion.com). 
+When we need to share sensitive information with someone who is not part of 1password, we use [secret.abtion.com](https://secret.abtion.com). 
 There, we can put any text and generate a safe link that can only be seen once and expires in 24 hours if it's not opened in that time. 
 Note that we need to inform the client on how the webpage works. Remember to ask the receiver to store the shared information safely.
