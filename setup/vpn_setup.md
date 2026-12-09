@@ -8,7 +8,7 @@ You need it when a customer's system only accepts connections from our office ad
 
 Ask in the Slack channel #access-and-permissions for VPN credentials for the CPH office.
 
-You will get your WireGuard config file as a 1Password item share link. Open the link and save the item in your private vault. Share links can expire, so do it soon. If you can't open the link, ask for a new one in #access-and-permissions.
+You will get your WireGuard config file as a 1Password item share link. Open the link and save the item to your private vault right away: the link expires, and it may only work once. If it asks for an email address, use the one the link was sent to. If you can't open the link, ask for a new one in #access-and-permissions.
 
 The config file looks like this, with real values instead of the placeholders:
 
