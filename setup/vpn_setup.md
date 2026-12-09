@@ -8,7 +8,7 @@ You need it when a customer's system only accepts connections from our office ad
 
 Ask in the Slack channel #access-and-permissions for VPN credentials for the CPH office.
 
-Your WireGuard config file is shared with you directly in 1Password. Make sure it ends up in your private vault.
+Your WireGuard config file is shared with you directly in 1Password. Make sure it ends up in your private vault: if it arrives in a vault others can open, move it rather than copy it, so nobody else can read your private key. If you can't open it, ask in #access-and-permissions.
 
 The config file looks like this, with real values instead of the placeholders:
 
